@@ -1,0 +1,7 @@
+FROM python:3.9-slim
+
+# Install MLflow and required dependencies for S3 and Postgres
+RUN pip install mlflow boto3 psycopg2-binary
+
+# Expose the default MLflow port
+EXPOSE 5000
